@@ -7,7 +7,7 @@ Pack experimental para Minecraft Java 26.1.2 con Fabric Loader 0.19.3.
 - 49 mods activos en formato JAR.
 - Se excluyeron todos los `*.disabled` y la subcarpeta `disbleds`.
 - No contiene configuraciones, cuentas, mundos, logs ni resource packs.
-- Inventario detallado: [MODS.md](https://github.com/kerlycanelita/zymekohs-mod-packs/blob/main/MODS.md).
+- Inventario detallado: [MODS.md](https://github.com/kerlycanelita/zymekohs-mod-packs/blob/main/docs/packs/experimental-26.1.2/MODS.md).
 
 ## Mods todavía no aprobados por Modrinth
 
